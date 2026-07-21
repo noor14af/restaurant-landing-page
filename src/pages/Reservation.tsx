@@ -1,11 +1,5 @@
-import React from 'react'
-
 function Reservation() {
-    return (
-        <div>
-
-        </div>
-    )
+    return <div></div>;
 }
 
-export default Reservation
+export default Reservation;
